@@ -1,4 +1,4 @@
-# CHS-CyperPatriot
+# CHS-CyberPatriot
 Tools and links related to Columbia HS CyberPatriot teams
 
 CHS-CyberPatriots	Columbia High School CyberPatriot 2022
