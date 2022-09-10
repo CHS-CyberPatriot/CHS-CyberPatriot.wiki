@@ -1,18 +1,13 @@
-[CHS-CyberPatriots](https://sites.google.com/view/chs-cyberpatriots/home?authuser=0)	
-[Home](https://sites.google.com/view/chs-cyberpatriots/home?authuser=0)[CHS CyberPatriot Team Pages](https://sites.google.com/view/chs-cyberpatriots/chs-cyberpatriot-team-pages?authuser=0)[Windows](https://sites.google.com/view/chs-cyberpatriots/windows?authuser=0)[Linux](https://sites.google.com/view/chs-cyberpatriots/linux?authuser=0)[Security Tools](https://sites.google.com/view/chs-cyberpatriots/security-tools?authuser=0)[How To's](https://sites.google.com/view/chs-cyberpatriots/how-tos?authuser=0)	
-CyberPatriot Battle Plan
-Windows 10 /Windows Server Battle Plan
-[Create restore point](https://www.google.com/url?q=https%3A%2F%2Fwinaero.com%2Fblog%2Fhow-to-create-a-restore-point-in-windows-10%2F&sa=D&sntz=1&usg=AOvVaw3aqOKQHjtvGLdPYp6jd7HL)
+**# CyberPatriot Battle Plan**
 
-[Enable Firewall / Defender](https://www.google.com/url?q=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fhelp%2F4028544%2Fwindows-10-turn-windows-defender-firewall-on-or-off&sa=D&sntz=1&usg=AOvVaw36xOrMacFzhb3hPwRgSlhm)
+**## Windows 10 /Windows Server Battle Plan**
 
-[Configure Defender AV for weekly scheduled scans](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fsecurity%2Fthreat-protection%2Fwindows-defender-antivirus%2Fscheduled-catch-up-scans-windows-defender-antivirus&sa=D&sntz=1&usg=AOvVaw3sPY_sDB4WAOWsGrvvdAHk)
-
-[Configure AppLocker](https://www.google.com/url?q=https%3A%2F%2Fwww.hackingarticles.in%2Fwindows-applocker-policy-a-beginners-guide%2F&sa=D&sntz=1&usg=AOvVaw3VdE4dU11UNSrFrpNTZQ6U)
-
-Run Windows update
-
-Open a admin powershell session
+1. [Create restore point](https://www.google.com/url?q=https%3A%2F%2Fwinaero.com%2Fblog%2Fhow-to-create-a-restore-point-in-windows-10%2F&sa=D&sntz=1&usg=AOvVaw3aqOKQHjtvGLdPYp6jd7HL)
+2. [Enable Firewall / Defender](https://www.google.com/url?q=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fhelp%2F4028544%2Fwindows-10-turn-windows-defender-firewall-on-or-off&sa=D&sntz=1&usg=AOvVaw36xOrMacFzhb3hPwRgSlhm)
+3. [Configure Defender AV for weekly scheduled scans](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fsecurity%2Fthreat-protection%2Fwindows-defender-antivirus%2Fscheduled-catch-up-scans-windows-defender-antivirus&sa=D&sntz=1&usg=AOvVaw3sPY_sDB4WAOWsGrvvdAHk)
+4. [Configure AppLocker](https://www.google.com/url?q=https%3A%2F%2Fwww.hackingarticles.in%2Fwindows-applocker-policy-a-beginners-guide%2F&sa=D&sntz=1&usg=AOvVaw3VdE4dU11UNSrFrpNTZQ6U)
+5. Run Windows update
+-Open a admin powershell session
 
 type Install-Module PSWindowsUpdate
 
