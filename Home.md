@@ -1,6 +1,6 @@
-**# CyberPatriot Battle Plan**
+# CyberPatriot Battle Plan
 
-**## Windows 10 /Windows Server Battle Plan**
+## Windows 10 /Windows Server Battle Plan
 
 1. [Create restore point](https://www.google.com/url?q=https%3A%2F%2Fwinaero.com%2Fblog%2Fhow-to-create-a-restore-point-in-windows-10%2F&sa=D&sntz=1&usg=AOvVaw3aqOKQHjtvGLdPYp6jd7HL)
 2. [Enable Firewall / Defender](https://www.google.com/url?q=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fhelp%2F4028544%2Fwindows-10-turn-windows-defender-firewall-on-or-off&sa=D&sntz=1&usg=AOvVaw36xOrMacFzhb3hPwRgSlhm)
@@ -22,7 +22,7 @@ close powershell
 
 
 
-**##Ubuntu Linux CyberPatriot Battle Plan**
+## Ubuntu Linux CyberPatriot Battle Plan
 1. [Enable GUFW Firewall](https://www.google.com/url?q=https%3A%2F%2Fitsfoss.com%2Fset-up-firewall-gufw%2F&sa=D&sntz=1&usg=AOvVaw2gYUNmapch2QcvfGSnJHZ_)
 2. [Enable ClamAV](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-install-and-use-clamav-antivirus-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw26OQrpHWZEcUc8kAkv9N4Q)
 3. [Install auditd](https://www.google.com/url?q=https%3A%2F%2Flinoxide.com%2Fhow-tos%2Fauditd-tool-security-auditing%2F&sa=D&sntz=1&usg=AOvVaw0tSUE0NYF7CIlS6K6rPrQE) and create [audit rules](https://www.google.com/url?q=https%3A%2F%2Fsecurity.stackexchange.com%2Fquestions%2F4629%2Fsimple-example-auditd-configuration&sa=D&sntz=1&usg=AOvVaw1q0CUOOf7_3_KLZ6ymfbI8)
