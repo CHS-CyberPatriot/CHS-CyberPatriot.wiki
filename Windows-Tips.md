@@ -3,6 +3,8 @@
 
 [Microsoft Baseline Security Analyzer 2.3](https://www.google.com/url?q=https%3A%2F%2Fwww.techspot.com%2Fdownloads%2F3886-microsoft-baseline-security-analyzer.html&sa=D&sntz=1&usg=AOvVaw0KEd944Qf8DIbploHz-_UT)
 
+[Top 10 CMD Commands used by Security Experts](https://allabouttesting.org/top-10-commands-prompt-commands-used-by-security-experts/)
+
 [The 10 most common Windows security vulnerabilities](https://www.google.com/url?q=https%3A%2F%2Fsearchenterprisedesktop.techtarget.com%2Ftip%2FThe-10-most-common-Windows-security-vulnerabilities&sa=D&sntz=1&usg=AOvVaw2G02AH85AURi18_MtDGj30)
 
 [Windows Checklist effingham county high schoolclubscyber patriotTips on Securing a Computer](https://www.google.com/url?q=https%3A%2F%2Fwww.effinghamschools.com%2FPage%2F19298&sa=D&sntz=1&usg=AOvVaw0aT2e1DH_z_21sj9aryFQi)
@@ -23,6 +25,10 @@
 
 ## PowerShell
 [PowerShell Tutorial (Especially for People Who Hate PowerShell) - Simple Programmer](https://www.google.com/url?q=https%3A%2F%2Fsimpleprogrammer.com%2Fpowershell-tutorial%2F&sa=D&sntz=1&usg=AOvVaw36cfDUc2HJGQkKSRwmHwe3)
+
+[Active Directory And Windows PowerShell - Basic Auditing For Security Professionals](https://blog.securestrux.com/active-directory-and-windows-powershell-basic-auditing-for-security-professionals)
+
+[Important PowerShell Commands for Cybersecurity Analysts](https://www.codecademy.com/article/important-powershell-commands-for-cybersecurity-analysts)
 
 [Introduction to Testing Your PowerShell Code with Pester - Simple Talk](https://www.google.com/url?q=https%3A%2F%2Fwww.red-gate.com%2Fsimple-talk%2Fsysadmin%2Fpowershell%2Fintroduction-to-testing-your-powershell-code-with-pester%2F&sa=D&sntz=1&usg=AOvVaw2HIV7ieC8ORL0YO_PKyIWZ)
 
