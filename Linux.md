@@ -3,6 +3,10 @@
 
 [83 useful Linux commands](https://www.google.com/url?q=https%3A%2F%2Fsearchdatacenter.techtarget.com%2Ftutorial%2F77-Linux-commands-and-utilities-youll-actually-use%3Fsrc%3D5946915%26asrc%3DEM_ERU_118543756%26utm_content%3Deru-rd2-control%26utm_medium%3DEM%26utm_source%3DERU%26utm_campaign%3D20190919_ERU%2520Transmission%2520for%252009%2F19%2F2019%2520%28U&sa=D&sntz=1&usg=AOvVaw1UR-iln3qR9CIe2xlqWS-S)
 
+[22 essential Linux security commands](https://www.networkworld.com/article/3272286/22-essential-security-commands-for-linux.html)
+
+[Useful Linux Commands](https://resources.infosecinstitute.com/topic/useful-linux-commands/)
+
 [34 Linux Server Security Tips & Checklists for Sysadmins](https://www.google.com/url?q=https%3A%2F%2Fwww.process.st%2Fserver-security%2F&sa=D&sntz=1&usg=AOvVaw0DrqAfPitDarfns6xXM5me)
 
 [40 Linux Server Hardening Security Tips [2019 edition]](https://www.google.com/url?q=https%3A%2F%2Fwww.cyberciti.biz%2Ftips%2Flinux-security.html&sa=D&sntz=1&usg=AOvVaw2aMXXA1C3iZLEcVelTmh1q)
