@@ -1,4 +1,9 @@
 ## Linux Tutorials
+
+[Linux apropos Command Tutorial for Beginners (5 Examples)](https://www.howtoforge.com/linux-apropos-command/)
+
+[apropos command in Linux with Examples](https://www.geeksforgeeks.org/apropos-command-in-linux-with-examples/)
+
 [LinuxCommand - Learning The Shell](http://www.google.com/url?q=http%3A%2F%2Flinuxcommand.org%2Flc3_learning_the_shell.php&sa=D&sntz=1&usg=AOvVaw2gnmLm5JqxNqH-sNFfpPb1)
 
 [83 useful Linux commands](https://www.google.com/url?q=https%3A%2F%2Fsearchdatacenter.techtarget.com%2Ftutorial%2F77-Linux-commands-and-utilities-youll-actually-use%3Fsrc%3D5946915%26asrc%3DEM_ERU_118543756%26utm_content%3Deru-rd2-control%26utm_medium%3DEM%26utm_source%3DERU%26utm_campaign%3D20190919_ERU%2520Transmission%2520for%252009%2F19%2F2019%2520%28U&sa=D&sntz=1&usg=AOvVaw1UR-iln3qR9CIe2xlqWS-S)
