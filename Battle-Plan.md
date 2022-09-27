@@ -18,6 +18,8 @@ close powershell
 [42 Windows Server Security Events You Should Monitor](https://www.xplg.com/windows-server-security-events-list/)
 7. Answer Forensic questions
 8. Reboot
+[Accounts: Limit local account use of blank passwords to console logon only](https://learn.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/accounts-limit-local-account-use-of-blank-passwords-to-console-logon-only)
+
 9. Run a system audit tool, [MS Compliance Toolkit ](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fsecurity%2Fthreat-protection%2Fsecurity-compliance-toolkit-10&sa=D&sntz=1&usg=AOvVaw2qAyAfdMi8xkbAYVvC_2W4) [MS SCT HowTo ](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2F%40markmotig%2Fsome-windows-hardening-with-free-tools-65bdddfcb3cd&sa=D&sntz=1&usg=AOvVaw0tJ55mnbB0PO4B_89HVKRh)
 10. Correct problems found in audit tool
 
