@@ -15,6 +15,7 @@ This will connect to the Windows Update servers and download the updates if foun
 type **Install-WindowsUpdate**
 close powershell
 6. Create an audit policy [WINDOWS ADVANCED LOGGING CHEAT SHEET ](https://www.google.com/url?q=https%3A%2F%2Fstatic1.squarespace.com%2Fstatic%2F552092d5e4b0661088167e5c%2Ft%2F5c58669615fcc0dce4024cc1%2F1549297303121%2FWindows%2BAdvanced%2BLogging%2BCheat%2BSheet_ver_Feb_2019_v1.2.pdf&sa=D&sntz=1&usg=AOvVaw3mT2vtTnc_tLZyRurhsj4F)
+[42 Windows Server Security Events You Should Monitor](https://www.xplg.com/windows-server-security-events-list/)
 7. Answer Forensic questions
 8. Reboot
 9. Run a system audit tool, [MS Compliance Toolkit ](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fsecurity%2Fthreat-protection%2Fsecurity-compliance-toolkit-10&sa=D&sntz=1&usg=AOvVaw2qAyAfdMi8xkbAYVvC_2W4) [MS SCT HowTo ](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2F%40markmotig%2Fsome-windows-hardening-with-free-tools-65bdddfcb3cd&sa=D&sntz=1&usg=AOvVaw0tJ55mnbB0PO4B_89HVKRh)
@@ -31,5 +32,6 @@ close powershell
 6. Answer Foresic questions
 7. Reboot
 8. [Follow Best Practices Guide](https://www.google.com/url?q=https%3A%2F%2Fwww.cyberciti.biz%2Ftips%2Flinux-security.html&sa=D&sntz=1&usg=AOvVaw2aMXXA1C3iZLEcVelTmh1q)
+[40 Linux Server Hardening Security Tips [2022 edition]](https://www.cyberciti.biz/tips/linux-security.html)
 9. Run a system audit tool, [Lynis](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-perform-system-security-auditing-with-lynis-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw2zjfl4iDcKUzlEc_blGiSQ)
 10. Correct problems found in audit tool
