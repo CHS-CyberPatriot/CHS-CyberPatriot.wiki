@@ -15,6 +15,10 @@
 
 [PowerShell Tutorial (Especially for People Who Hate PowerShell) - Simple Programmer](https://www.google.com/url?q=https%3A%2F%2Fsimpleprogrammer.com%2Fpowershell-tutorial%2F&sa=D&sntz=1&usg=AOvVaw36cfDUc2HJGQkKSRwmHwe3)
 
+[GET-HELPMATCH - SEARCH HELP (APROPOS) IN POWERSHELL](https://www.leeholmes.com/get-helpmatch-search-help-apropos-in-powershell/)
+
+[apropos](https://devops-collective-inc.gitbook.io/a-unix-person-s-guide-to-powershell/commands-detail-a)
+
 [Introduction to Testing Your PowerShell Code with Pester - Simple Talk](https://www.google.com/url?q=https%3A%2F%2Fwww.red-gate.com%2Fsimple-talk%2Fsysadmin%2Fpowershell%2Fintroduction-to-testing-your-powershell-code-with-pester%2F&sa=D&sntz=1&usg=AOvVaw2HIV7ieC8ORL0YO_PKyIWZ)
 
 [Windows PowerShell Tutorial For Beginners](https://www.google.com/url?q=https%3A%2F%2Fblog.varonis.com%2Fwindows-powershell-tutorials%2F&sa=D&sntz=1&usg=AOvVaw0TVEQUowuQgLXB4emhmW1g)
