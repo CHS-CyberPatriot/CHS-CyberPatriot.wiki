@@ -14,6 +14,8 @@
 
 [34 Linux Server Security Tips & Checklists for Sysadmins](https://www.google.com/url?q=https%3A%2F%2Fwww.process.st%2Fserver-security%2F&sa=D&sntz=1&usg=AOvVaw0DrqAfPitDarfns6xXM5me)
 
+[CyberPatriot/CyberPatriotScript](https://github.com/Ryan-Galligher/CyberPatriot/blob/master/CyberPatriotScript)
+
 [40 Linux Server Hardening Security Tips [2019 edition]](https://www.google.com/url?q=https%3A%2F%2Fwww.cyberciti.biz%2Ftips%2Flinux-security.html&sa=D&sntz=1&usg=AOvVaw2aMXXA1C3iZLEcVelTmh1q)
 
 [Linux hardening: A 15-step checklist for a secure Linux server](https://www.google.com/url?q=https%3A%2F%2Fwww.pluralsight.com%2Fblog%2Fit-ops%2Flinux-hardening-secure-server-checklist&sa=D&sntz=1&usg=AOvVaw0iOIRWKPlIPzW89dHyFCVe)
