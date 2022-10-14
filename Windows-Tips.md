@@ -13,6 +13,8 @@
 
 [https://www.thomasmaurer.ch/2018/07/manage-local-windows-user-powershell/](https://www.google.com/url?q=https%3A%2F%2Fwww.thomasmaurer.ch%2F2018%2F07%2Fmanage-local-windows-user-powershell%2F&sa=D&sntz=1&usg=AOvVaw38JFe4nL4MgGddGSdmfjLW)
 
+[42 Windows Server Security Events You Should Monitor](https://www.xplg.com/windows-server-security-events-list/)
+
 [PowerShell Tutorial (Especially for People Who Hate PowerShell) - Simple Programmer](https://www.google.com/url?q=https%3A%2F%2Fsimpleprogrammer.com%2Fpowershell-tutorial%2F&sa=D&sntz=1&usg=AOvVaw36cfDUc2HJGQkKSRwmHwe3)
 
 [GET-HELPMATCH - SEARCH HELP (APROPOS) IN POWERSHELL](https://www.leeholmes.com/get-helpmatch-search-help-apropos-in-powershell/)
