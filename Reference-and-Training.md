@@ -12,6 +12,11 @@
 
 [Cybrary](https://www.google.com/url?q=https%3A%2F%2Fwww.cybrary.it%2F&sa=D&sntz=1&usg=AOvVaw0LHydjWxb4rI4cDbCkhAY9)
 
+https://www.spiceworks.com/tech/it-careers-skills/articles/top-entry-level-it-certifications/
+https://www.rasmussen.edu/degrees/technology/blog/it-certifications/
+https://www.cio.com/article/222343/10-best-entry-level-it-certifications-to-launch-your-career.html
+https://alison.com/certificate-courses/it
+
 ## MISC
 [CyberLab Setup Process](https://www.google.com/url?q=https%3A%2F%2Fwww.process.st%2Fchecklist%2Fcyberlab-setup-process%2F%23download--build-practice-images-windows--linux&sa=D&sntz=1&usg=AOvVaw2NHPd2lRBGkTHEDuS90CXm)
 
