@@ -37,3 +37,25 @@ close powershell
 [40 Linux Server Hardening Security Tips [2022 edition]](https://www.cyberciti.biz/tips/linux-security.html)
 9. Run a system audit tool, [Lynis](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-perform-system-security-auditing-with-lynis-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw2zjfl4iDcKUzlEc_blGiSQ)
 10. Correct problems found in audit tool
+
+## TIPS
+
+[14 Essential Keyboard Shortcuts for Ubuntu (Plus Cheat Sheet!) - OMG! Ubuntu! (omgubuntu.co.uk)](https://www.omgubuntu.co.uk/2019/09/useful-ubuntu-keyboard-shortcuts)
+
+[Useful keyboard shortcuts (ubuntu.com)](https://help.ubuntu.com/stable/ubuntu-help/shell-keyboard-shortcuts.html.en)
+
+[apropos command in Linux with Examples - GeeksforGeeks](https://www.geeksforgeeks.org/apropos-command-in-linux-with-examples/)
+
+[7 Brilliant Tips for Newbies to Get Comfortable on Linux - Gizbot News](https://www.gizbot.com/computer/features/linux-ubuntu-tips-commands-news-033204.html)
+
+ 
+
+[Keyboard shortcuts in Windows (microsoft.com)](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
+
+[List of all Windows 10 keyboard shortcuts: The ultimate guide | Windows Central](https://www.windowscentral.com/best-windows-10-keyboard-shortcuts)
+
+[20 Finding Help (apropos, HELP) (cglab.ca)](https://cglab.ca/~morin/teaching/1405/clcc/book/cli-crash-coursech20.html)
+
+[Complete Guide to Your Windows System Run Commands (lifewire.com)](https://www.lifewire.com/windows-run-command-guide-3401937)
+
+[Useful Run Commands Every Windows User Should Know - Make Tech Easier](https://www.maketecheasier.com/20-run-commands-windows/)
