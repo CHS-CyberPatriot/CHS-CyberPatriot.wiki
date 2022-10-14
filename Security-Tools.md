@@ -13,6 +13,7 @@
 [Microsoft Security Compliance Toolkit 1.0 -Docs](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fsecurity%2Fthreat-protection%2Fsecurity-compliance-toolkit-10&sa=D&sntz=1&usg=AOvVaw2qAyAfdMi8xkbAYVvC_2W4)
 
 [Microsoft Security Compliance Toolkit -HowTo's](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2F%40markmotig%2Fsome-windows-hardening-with-free-tools-65bdddfcb3cd&sa=D&sntz=1&usg=AOvVaw0tJ55mnbB0PO4B_89HVKRh)
+[List of free Security Tools from Microsoft](https://www.thewindowsclub.com/free-security-tools-microsoft)
 
 ## SCAP and Audit Tools
 [Security Content Automation Protocol (SCAP) – DoD Cyber Exchange](https://www.google.com/url?q=https%3A%2F%2Fpublic.cyber.mil%2Fstigs%2Fscap%2F&sa=D&sntz=1&usg=AOvVaw2lrlYGfb_A8UuTWhlE8Rlg) 
@@ -41,3 +42,22 @@
 [57 open source app sec tools: A guide to free application security software](https://www.google.com/url?q=https%3A%2F%2Ftechbeacon.com%2Fapp-dev-testing%2F57-open-source-app-sec-tools-guide-free-application-security-software&sa=D&sntz=1&usg=AOvVaw0vVh7Dl71tmJR8lxNQZXl5)
 
 [https://nsacyber.github.io/opensource.html](https://www.google.com/url?q=https%3A%2F%2Fnsacyber.github.io%2Fopensource.html&sa=D&sntz=1&usg=AOvVaw1FYh2J3T2rm3PaBs4J750P)
+
+https://mail.google.com/mail/u/0/#inbox/FMfcgzGqQJmnFdhCsdTcsssNwfMQdZdH
+
+https://www.google.com/search?q=CIS+hardening+script+free+download&ei=kkERY_esL-alqtsP7Pul8Ao&start=30&sa=N&ved=2ahUKEwj3vcf24PT5AhXmkmoFHex9Ca44FBDw0wN6BAgMEE8&biw=1514&bih=858&dpr=1
+
+https://awesomeopensource.com/projects/cis-benchmark
+
+https://awesomeopensource.com/project/decalage2/awesome-security-hardening
+
+https://awesomeopensource.com/project/Jsitech/JShielder
+
+https://awesomeopensource.com/project/NVISOsecurity/posh-dsc-windows-hardening
+
+https://awesomeopensource.com/project/finalduty/cis-benchmarks-audit
+
+https://awesomeopensource.com/project/Jsitech/JShielder
+
+https://awesomeopensource.com/project/NVISOsecurity/posh-dsc-windows-hardening
+https://awesomeopensource.com/project/finalduty/cis-benchmarks-audit
