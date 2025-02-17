@@ -1,6 +1,8 @@
 ## Linux Tools
 [Cool Linux security tools](https://www.google.com/url?q=https%3A%2F%2Fwww.ubuntupit.com%2Fbest-20-linux-security-tools-recommendation-from-the-linux-experts%2F&sa=D&sntz=1&usg=AOvVaw3SD7dQvnenj_gRnV_nnMJA)
 
+[cis-benchmarks-audit](https://github.com/finalduty/cis-benchmarks-audit)
+
 [Lynis audit tool](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-perform-system-security-auditing-with-lynis-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw2zjfl4iDcKUzlEc_blGiSQ)
 
 [Tiger](https://www.google.com/url?q=https%3A%2F%2Fwww.tecmint.com%2Ftiger-linux-security-audit-intrusion-detection-tool%2F&sa=D&sntz=1&usg=AOvVaw0l5hI088C2UbPIAQXOUL4R)
@@ -14,6 +16,9 @@
 
 [Microsoft Security Compliance Toolkit -HowTo's](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2F%40markmotig%2Fsome-windows-hardening-with-free-tools-65bdddfcb3cd&sa=D&sntz=1&usg=AOvVaw0tJ55mnbB0PO4B_89HVKRh)
 [List of free Security Tools from Microsoft](https://www.thewindowsclub.com/free-security-tools-microsoft)
+
+[CIS-Auditor-Windows](https://github.com/Myohannn/CIS-Auditor-Windows)
+
 
 ## SCAP and Audit Tools
 [Security Content Automation Protocol (SCAP) – DoD Cyber Exchange](https://www.google.com/url?q=https%3A%2F%2Fpublic.cyber.mil%2Fstigs%2Fscap%2F&sa=D&sntz=1&usg=AOvVaw2lrlYGfb_A8UuTWhlE8Rlg) 
