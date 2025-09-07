@@ -93,19 +93,124 @@ Why: This prevents unauthorized or malicious software from being executed.
 
 
 ## Ubuntu Linux CyberPatriot Battle Plan
-1. [Enable GUFW Firewall](https://www.google.com/url?q=https%3A%2F%2Fitsfoss.com%2Fset-up-firewall-gufw%2F&sa=D&sntz=1&usg=AOvVaw2gYUNmapch2QcvfGSnJHZ_)
-2. [Enable ClamAV](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-install-and-use-clamav-antivirus-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw26OQrpHWZEcUc8kAkv9N4Q)
-3. [Install auditd](https://www.google.com/url?q=https%3A%2F%2Flinoxide.com%2Fhow-tos%2Fauditd-tool-security-auditing%2F&sa=D&sntz=1&usg=AOvVaw0tSUE0NYF7CIlS6K6rPrQE) and create [audit rules](https://www.google.com/url?q=https%3A%2F%2Fsecurity.stackexchange.com%2Fquestions%2F4629%2Fsimple-example-auditd-configuration&sa=D&sntz=1&usg=AOvVaw1q0CUOOf7_3_KLZ6ymfbI8)
-4.[Enable Apparmor](https://www.google.com/url?q=https%3A%2F%2Fwww.techrepublic.com%2Farticle%2Fhow-to-set-the-apparmor-mode-for-a-service-in-ubuntu-server%2F&sa=D&sntz=1&usg=AOvVaw2xBk5PjiledaUF6KgHhFo_)
-5. Update   terminal: **sudo apt-get update**
-6. Answer Foresic questions
-7. Reboot
-8. [Follow Best Practices Guide](https://www.google.com/url?q=https%3A%2F%2Fwww.cyberciti.biz%2Ftips%2Flinux-security.html&sa=D&sntz=1&usg=AOvVaw2aMXXA1C3iZLEcVelTmh1q)
-[40 Linux Server Hardening Security Tips [2022 edition]](https://www.cyberciti.biz/tips/linux-security.html)
-9. Run a system audit tool, [Lynis](https://www.google.com/url?q=https%3A%2F%2Fkifarunix.com%2Fhow-to-perform-system-security-auditing-with-lynis-on-ubuntu-18-04%2F&sa=D&sntz=1&usg=AOvVaw2zjfl4iDcKUzlEc_blGiSQ)
-10. Correct problems found in audit tool
+🐧 ### Linux (Ubuntu) Battle Plan
+This guide covers hardening procedures for Ubuntu Linux environments. Linux is powerful and flexible, so precision is key.
 
-## TIPS
+**Priority 1: The First 15 Minutes**
+Read the README File:
+
+Action: cat ~/README.txt. Stop and read the instructions. It contains vital information.
+
+Why: The README tells you which services (like apache2 or sshd) are required. Disabling the wrong service can cost you points.
+
+**Change All User Passwords:**
+
+Action: Use passwd <username> for every user on the system, especially root. Make passwords strong and unique.
+
+Why: Just like on Windows, weak or default passwords are the #1 vulnerability.
+
+**Review All User Accounts:**
+
+Action: Examine the /etc/passwd file (cat /etc/passwd). Look for any unfamiliar user accounts. Pay close attention to users with a UID of 0 (root access).
+
+Why: Attackers create hidden or unauthorized accounts for persistence. Lock or delete any accounts that don't belong.
+
+**Check for Malicious Processes:**
+
+Action: Use ps aux or top to view all running processes. Look for anything with a strange name or high CPU usage.
+
+Why: Malicious scripts or reverse shells can be running in the background. Kill any suspicious processes with kill -9 <PID>.
+
+**Check Listening Ports:**
+
+Action: Run netstat -tulpn or ss -tulpn. This shows all open ports and the services listening on them.
+
+Why: This is the fastest way to find unauthorized network services (like a backdoor listener). If you see a service that shouldn't be running, stop it.
+
+**Priority 2: Core Security Hardening**
+Update the System:
+
+Action: Run sudo apt update and then sudo apt upgrade -y.
+
+Why: Updates patch critical security vulnerabilities in the operating system and installed software.
+
+**Configure the Firewall (UFW):**
+
+Action: Enable the Uncomplicated Firewall with sudo ufw enable. Allow only the services required by the README (e.g., sudo ufw allow ssh, sudo ufw allow http).
+
+Why: A properly configured firewall is your best defense against network scans and attacks.
+
+**Secure SSH (sshd_config):**
+
+Action: Edit the SSH configuration file (sudo nano /etc/ssh/sshd_config). Disable root login (PermitRootLogin no).
+
+Why: Disabling direct root login forces attackers (and administrators) to log in as a regular user first, which is more secure and creates a better audit trail.
+
+**Review sudo Access:**
+
+Action: Check which users have sudo privileges by viewing the sudo or admin group members (getent group sudo). Remove any unauthorized users from this group (sudo gpasswd -d <username> sudo).
+
+Why: Sudo access gives a user full root control. It must be strictly limited to authorized administrators.
+
+**Check for Malware & Rootkits:**
+
+Action: Install and run chkrootkit and rkhunter to scan for common rootkits.
+
+Why: Rootkits are a form of deep-level malware that can be very difficult to detect manually.
+
+**Priority 3: Advanced Hardening**
+**Set Strong Password Policies:**
+
+Action: Install libpam-pwquality and edit /etc/security/pwquality.conf to enforce password complexity, length, and history.
+
+Why: This prevents users from choosing weak passwords that can be easily cracked.
+
+**Configure System Auditing (auditd):**
+
+Action: Install auditd and configure rules in /etc/audit/rules.d/ to monitor for critical file changes (like /etc/passwd) and suspicious system calls.
+
+Why: Auditing provides a detailed log of system activity, which is essential for forensic investigations.
+
+🔎 ### Forensics & Incident Response Guide
+In every competition, you will be asked forensics questions. These questions require you to act like a digital detective, searching for clues left behind by an attacker.
+
+**The Golden Questions of Forensics**
+Who logged in? (Which user accounts?)
+
+What did they do? (What files were changed? What programs were run?)
+
+When did it happen? (Timestamps are critical!)
+
+Where did they come from? (IP addresses, logon types)
+
+**Common Forensics Tasks & How to Solve Them**
+**"What is the secret message in this file?" (Steganography/File Analysis)**
+
+How: Look for unusually large image files or documents. Use the strings command in Linux or open files in Notepad on Windows to look for plain text. Check file properties and metadata.
+
+"An attacker downloaded a file. What was the filename?" (Browser/System History)
+
+How: Check the browser history (Chrome, Firefox, Edge). Look in the user's Downloads folder. Check the user's command history in Linux (.bash_history).
+
+**"Who was the last user to log in?" (Event Logs/Log Files)**
+
+Windows: Open Event Viewer (eventvwr.msc), go to Windows Logs > Security. Filter for Event ID 4624 (An account was successfully logged on).
+
+Linux: Use the last or lastlog commands. Check the /var/log/auth.log file (grep "Accepted password" /var/log/auth.log).
+
+**"An attacker changed a file. When was it modified?" (File System Forensics)**
+
+Windows: Right-click the file -> Properties.
+
+Linux: Use the stat <filename> command.
+
+**"What malicious service was added?" (System Configuration)**
+
+Windows: Open services.msc and look for services with strange names or descriptions. Check Task Scheduler for suspicious scheduled tasks.
+
+Linux: Check the contents of /etc/init.d/ or /etc/systemd/system/ for unusual scripts. Look at crontab -l for suspicious scheduled jobs.
+
+### TIPS
 
 [14 Essential Keyboard Shortcuts for Ubuntu (Plus Cheat Sheet!) - OMG! Ubuntu! (omgubuntu.co.uk)](https://www.omgubuntu.co.uk/2019/09/useful-ubuntu-keyboard-shortcuts)
 
