@@ -1,5 +1,46 @@
 # CyberPatriot Battle Plan
 
+## 🔎 Forensics & Incident Response Guide
+In every competition, you will be asked forensics questions. These questions require you to act like a digital detective, searching for clues left behind by an attacker.
+
+### **The Golden Questions of Forensics**
+Who logged in? (Which user accounts?)
+
+What did they do? (What files were changed? What programs were run?)
+
+When did it happen? (Timestamps are critical!)
+
+Where did they come from? (IP addresses, logon types)
+
+### **Common Forensics Tasks & How to Solve Them**
+**"What is the secret message in this file?" (Steganography/File Analysis)**
+
+How: Look for unusually large image files or documents. Use the strings command in Linux or open files in Notepad on Windows to look for plain text. Check file properties and metadata.
+
+"An attacker downloaded a file. What was the filename?" (Browser/System History)
+
+How: Check the browser history (Chrome, Firefox, Edge). Look in the user's Downloads folder. Check the user's command history in Linux (.bash_history).
+
+**"Who was the last user to log in?" (Event Logs/Log Files)**
+
+Windows: Open Event Viewer (eventvwr.msc), go to Windows Logs > Security. Filter for Event ID 4624 (An account was successfully logged on).
+
+Linux: Use the last or lastlog commands. Check the /var/log/auth.log file (grep "Accepted password" /var/log/auth.log).
+
+**"An attacker changed a file. When was it modified?" (File System Forensics)**
+
+Windows: Right-click the file -> Properties.
+
+Linux: Use the stat <filename> command.
+
+**"What malicious service was added?" (System Configuration)**
+
+Windows: Open services.msc and look for services with strange names or descriptions. Check Task Scheduler for suspicious scheduled tasks.
+
+Linux: Check the contents of /etc/init.d/ or /etc/systemd/system/ for unusual scripts. Look at crontab -l for suspicious scheduled jobs.
+
+
+
 ## Windows 10 /Windows Server Battle Plan
 
 This guide covers hardening procedures for Windows Desktop environments (e.g., Windows 10, Windows 11). Prioritize these tasks to maximize points and secure the system efficiently.
@@ -168,45 +209,6 @@ Why: This prevents users from choosing weak passwords that can be easily cracked
 Action: Install auditd and configure rules in /etc/audit/rules.d/ to monitor for critical file changes (like /etc/passwd) and suspicious system calls.
 
 Why: Auditing provides a detailed log of system activity, which is essential for forensic investigations.
-
-🔎 ## Forensics & Incident Response Guide
-In every competition, you will be asked forensics questions. These questions require you to act like a digital detective, searching for clues left behind by an attacker.
-
-### **The Golden Questions of Forensics**
-Who logged in? (Which user accounts?)
-
-What did they do? (What files were changed? What programs were run?)
-
-When did it happen? (Timestamps are critical!)
-
-Where did they come from? (IP addresses, logon types)
-
-### **Common Forensics Tasks & How to Solve Them**
-**"What is the secret message in this file?" (Steganography/File Analysis)**
-
-How: Look for unusually large image files or documents. Use the strings command in Linux or open files in Notepad on Windows to look for plain text. Check file properties and metadata.
-
-"An attacker downloaded a file. What was the filename?" (Browser/System History)
-
-How: Check the browser history (Chrome, Firefox, Edge). Look in the user's Downloads folder. Check the user's command history in Linux (.bash_history).
-
-**"Who was the last user to log in?" (Event Logs/Log Files)**
-
-Windows: Open Event Viewer (eventvwr.msc), go to Windows Logs > Security. Filter for Event ID 4624 (An account was successfully logged on).
-
-Linux: Use the last or lastlog commands. Check the /var/log/auth.log file (grep "Accepted password" /var/log/auth.log).
-
-**"An attacker changed a file. When was it modified?" (File System Forensics)**
-
-Windows: Right-click the file -> Properties.
-
-Linux: Use the stat <filename> command.
-
-**"What malicious service was added?" (System Configuration)**
-
-Windows: Open services.msc and look for services with strange names or descriptions. Check Task Scheduler for suspicious scheduled tasks.
-
-Linux: Check the contents of /etc/init.d/ or /etc/systemd/system/ for unusual scripts. Look at crontab -l for suspicious scheduled jobs.
 
 ### TIPS
 
