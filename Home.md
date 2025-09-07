@@ -19,7 +19,7 @@ Refer to the "Tools of the Trade" page for quick command references and tool exp
 ## Our Battle Plans
 [Windows Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#windows-10-windows-server-battle-plan)
 
-[Linux (Ubuntu) Battle Plan](https://www.google.com/search?q=./Linux-Ubuntu-Battle-Plan)
+[Linux (Ubuntu) Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#ubuntu-linux-cyberpatriot-battle-plan)
 
 [Forensics & Incident Response Guide](https://www.google.com/search?q=./Forensics-%26-Incident-Response-Guide)
 
