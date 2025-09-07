@@ -17,12 +17,13 @@ If time permits, proceed to the "Advanced Hardening" checklist. These tasks can 
 Refer to the "Tools of the Trade" page for quick command references and tool explanations.
 
 ## Our Battle Plans
+
+[🔎 Forensics & Incident Response Guide](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#-forensics--incident-response-guide)
+
 [Windows Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#windows-10-windows-server-battle-plan)
 
-[Linux (Ubuntu) Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#ubuntu-linux-cyberpatriot-battle-plan)
+[Linux (Ubuntu) Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#linux-ubuntu-battle-plan)
 
-[Forensics & Incident Response Guide](https://www.google.com/search?q=./Forensics-%26-Incident-Response-Guide)
-
-[Tools of the Trade](https://www.google.com/search?q=./Tools-of-the-Trade)
+[Tools of the Trade](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#tips)
 
 Remember the mission: We are here to learn, compete ethically, and become the next generation of cybersecurity professionals. Let's get to work!
