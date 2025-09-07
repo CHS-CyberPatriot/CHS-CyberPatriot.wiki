@@ -91,12 +91,10 @@ Action: Use AppLocker (gpedit.msc) to create rules that only allow approved appl
 
 Why: This prevents unauthorized or malicious software from being executed.
 
-
-## Ubuntu Linux CyberPatriot Battle Plan
-🐧 ### Linux (Ubuntu) Battle Plan
+🐧 ## Linux (Ubuntu) Battle Plan
 This guide covers hardening procedures for Ubuntu Linux environments. Linux is powerful and flexible, so precision is key.
 
-**Priority 1: The First 15 Minutes**
+### **Priority 1: The First 15 Minutes**
 Read the README File:
 
 Action: cat ~/README.txt. Stop and read the instructions. It contains vital information.
@@ -127,8 +125,8 @@ Action: Run netstat -tulpn or ss -tulpn. This shows all open ports and the servi
 
 Why: This is the fastest way to find unauthorized network services (like a backdoor listener). If you see a service that shouldn't be running, stop it.
 
-**Priority 2: Core Security Hardening**
-Update the System:
+### **Priority 2: Core Security Hardening**
+**Update the System:**
 
 Action: Run sudo apt update and then sudo apt upgrade -y.
 
@@ -158,7 +156,7 @@ Action: Install and run chkrootkit and rkhunter to scan for common rootkits.
 
 Why: Rootkits are a form of deep-level malware that can be very difficult to detect manually.
 
-**Priority 3: Advanced Hardening**
+### **Priority 3: Advanced Hardening**
 **Set Strong Password Policies:**
 
 Action: Install libpam-pwquality and edit /etc/security/pwquality.conf to enforce password complexity, length, and history.
@@ -171,10 +169,10 @@ Action: Install auditd and configure rules in /etc/audit/rules.d/ to monitor for
 
 Why: Auditing provides a detailed log of system activity, which is essential for forensic investigations.
 
-🔎 ### Forensics & Incident Response Guide
+🔎 ## Forensics & Incident Response Guide
 In every competition, you will be asked forensics questions. These questions require you to act like a digital detective, searching for clues left behind by an attacker.
 
-**The Golden Questions of Forensics**
+### **The Golden Questions of Forensics**
 Who logged in? (Which user accounts?)
 
 What did they do? (What files were changed? What programs were run?)
@@ -183,7 +181,7 @@ When did it happen? (Timestamps are critical!)
 
 Where did they come from? (IP addresses, logon types)
 
-**Common Forensics Tasks & How to Solve Them**
+### **Common Forensics Tasks & How to Solve Them**
 **"What is the secret message in this file?" (Steganography/File Analysis)**
 
 How: Look for unusually large image files or documents. Use the strings command in Linux or open files in Notepad on Windows to look for plain text. Check file properties and metadata.
