@@ -17,9 +17,7 @@ If time permits, proceed to the "Advanced Hardening" checklist. These tasks can 
 Refer to the "Tools of the Trade" page for quick command references and tool explanations.
 
 ## Our Battle Plans
-[Windows Desktop Battle Plan](https://www.google.com/search?q=./Windows-Desktop-Battle-Plan)
-
-[Windows Server Battle Plan](https://www.google.com/search?q=./Windows-Server-Battle-Plan)
+[Windows Battle Plan](https://github.com/CHS-CyberPatriot/CHS-CyberPatriot/wiki/Battle-Plan#windows-10-windows-server-battle-plan)
 
 [Linux (Ubuntu) Battle Plan](https://www.google.com/search?q=./Linux-Ubuntu-Battle-Plan)
 
