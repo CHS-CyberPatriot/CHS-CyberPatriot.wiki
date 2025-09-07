@@ -91,7 +91,7 @@ Action: Use AppLocker (gpedit.msc) to create rules that only allow approved appl
 
 Why: This prevents unauthorized or malicious software from being executed.
 
-🐧 ## Linux (Ubuntu) Battle Plan
+🐧## Linux (Ubuntu) Battle Plan
 This guide covers hardening procedures for Ubuntu Linux environments. Linux is powerful and flexible, so precision is key.
 
 ### **Priority 1: The First 15 Minutes**
